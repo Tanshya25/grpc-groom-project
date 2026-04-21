@@ -36,3 +36,6 @@ using (var input = File.OpenRead("emp.dat"))
 Console.WriteLine("Protobuf test complete :-)");
 
 // dotnet add package Google.Protobuf    dotnet add package Grpc.Tools
+
+
+//improved stream handling
